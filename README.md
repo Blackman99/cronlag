@@ -1,5 +1,7 @@
 <p align="center"><img src="site/logo.svg" width="120" alt="cronlag logo: a carved cuckoo clock house with its bird out"></p>
 <h1 align="center">cronlag</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blackman99-cronlag-c355883c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blackman99-cronlag-c355883c)
+
 <p align="center"><b>Your cron said 06:00. GitHub ran it at 11:50.</b><br>Slot-by-slot lag for scheduled GitHub Actions workflows, the cause checks, and a catch-up that doesn't double-run.</p>
 <p align="center"><a href="https://blackman99.github.io/cronlag/">Live check in your browser</a> · <a href="https://blackman99.github.io/cronlag/docs/">Docs</a> · <a href="https://github.com/Blackman99/cronlag/releases/latest">Release</a></p>
 
